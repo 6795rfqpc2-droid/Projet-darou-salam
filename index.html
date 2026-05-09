@@ -1,0 +1,238 @@
+<!-- ========================= -->
+<!-- index.html -->
+<!-- ========================= -->
+
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+
+  <meta charset="UTF-8">
+
+  <meta
+    name="viewport"
+    content="width=device-width, initial-scale=1.0">
+
+  <title> DAROU SALAM MultiServices </title>
+
+  <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+  <!-- HEADER -->
+
+  <header>
+
+    <h1>DAROU SALAM MultiServices</h1>
+
+    <p>
+      Gestion des transactions,
+      commissions et archives
+    </p>
+
+  </header>
+
+  <!-- AJOUT TRANSACTION -->
+
+  <section class="card">
+
+    <h2>Nouvelle Transaction</h2>
+
+    <div class="formulaire">
+
+      <input
+        type="text"
+        id="prenom"
+        placeholder="Prénom Agent">
+
+      <input
+        type="number"
+        id="montant"
+        placeholder="Montant">
+
+      <select id="type">
+
+        <option>Dépôt</option>
+
+        <option>Retrait</option>
+
+        <option>Facture</option>
+
+        <option>Crédit</option>
+
+        <option>Passe</option>
+
+      </select>
+
+      <select id="service">
+
+        <option>Wave</option>
+
+        <option>Orange Money</option>
+
+      </select>
+
+      <button onclick="ajouterTransaction()">
+        Ajouter
+      </button>
+
+    </div>
+
+  </section>
+
+  <!-- HISTORIQUE -->
+
+  <section class="card">
+
+    <h2>Historique Transactions</h2>
+
+    <table>
+
+      <thead>
+
+        <tr>
+
+          <th>Date</th>
+
+          <th>Heure</th>
+
+          <th>Agent</th>
+
+          <th>Montant</th>
+
+          <th>Type</th>
+
+          <th>Service</th>
+
+          <th>Actions</th>
+
+        </tr>
+
+      </thead>
+
+      <tbody id="tableau">
+
+      </tbody>
+
+    </table>
+
+  </section>
+
+  <!-- COMMISSIONS -->
+
+  <section class="card">
+
+    <h2>Commissions Journalières</h2>
+
+    <div class="formulaire">
+
+      <input
+        type="date"
+        id="dateCommission">
+
+      <select id="serviceCommission">
+
+        <option>Wave</option>
+
+        <option>Orange Money</option>
+
+      </select>
+
+      <input
+        type="number"
+        id="commissionJour"
+        placeholder="Commission du jour">
+
+      <button onclick="ajouterCommission()">
+        Ajouter Commission
+      </button>
+
+    </div>
+
+  </section>
+
+  <!-- HISTORIQUE COMMISSIONS -->
+
+  <section class="card">
+
+    <h2>Historique Commissions</h2>
+
+    <table>
+
+      <thead>
+
+        <tr>
+
+          <th>Date</th>
+
+          <th>Service</th>
+
+          <th>Commission</th>
+
+          <th>Actions</th>
+
+        </tr>
+
+      </thead>
+
+      <tbody id="tableauCommissions">
+
+      </tbody>
+
+    </table>
+
+  </section>
+
+  <!-- RESULTAT AGENTS -->
+
+  <section class="card">
+
+    <h2>Résultat Agents</h2>
+
+    <div id="commissionsAgents">
+
+    </div>
+
+  </section>
+
+  <!-- BILAN -->
+
+  <section class="card">
+
+    <h2>Bilan Général</h2>
+
+    <div id="bilan">
+
+    </div>
+
+  </section>
+
+  <!-- ARCHIVES -->
+
+  <section class="card">
+
+    <h2>Archives Mensuelles</h2>
+
+    <div id="archives">
+
+    </div>
+
+  </section>
+
+  <!-- NOUVEAU MOIS -->
+
+  <div class="btn-mois">
+
+    <button onclick="nouveauMois()">
+      Nouveau Mois
+    </button>
+
+  </div>
+
+  <script src="script.js"></script>
+
+</body>
+
+</html>
